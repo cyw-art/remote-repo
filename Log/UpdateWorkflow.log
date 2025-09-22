@@ -1,0 +1,363 @@
+2025-09-18 - 19:08:12
+Workflow 'Update workflow.' started.
+              Using DaVinci Configurator  5.18.37 SP1 (x86_64).
+ 19:08:12 - Action 'Validate workflow environment' started.
+ 19:08:12 - Action 'Validate dpa file' started.
+ 19:08:13 - Action 'Validate dpa file' successfully finished.
+ 19:08:13 - Action 'SLP conformance check' started.
+ 19:08:13 - Action 'SLP conformance check' successfully finished.
+ 19:08:13 - Action 'Validate workflow environment' successfully finished.
+ 19:08:13 - Action 'Input File Pre-Processing' started.
+ 19:08:13 - Action 'Converting legacy file(s) to AUTOSAR files' started.
+ 19:08:13 - Action 'Converting legacy file(s) to AUTOSAR files' started.
+              Convert legacy file(s) to System Description.
+              Used executable: G:\BaiduNetdiskDownload\autosar tools\AUTOSAR_TOOLs\S32K144_SIP\MICROSAR\CBD1800257_D01_S32K1xx\Generators\LegacyDb2SystemDescrConverter\LegacyDb2SystemDescrConverter.exe.
+              Arguments: "G:\BaiduNetdiskDownload\autosar tools\AUTOSAR_TOOLs\S32K144_SIP\MICROSAR\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Inputfiles\CAN.dbc" -o "C:\Users\wb\AppData\Local\Temp\DaVinci\Cfg-3474142\LegacyConverterResults\1758193693622-0\ConvertedLegacy" -r 42 -e -v 19.
+              
+              Vector Legacy Database Converter.
+              Version: 1.8.24.0.
+              Copyright (c) 2018 Vector Informatik GmbH.
+              License is restricted to the usage with CBD1800257 (D01) for MSR_Vector_SLP4.
+              
+              [info] SIP License found as G:\BaiduNetdiskDownload\autosar tools\AUTOSAR_TOOLs\S32K144_SIP\MICROSAR\CBD1800257_D01_S32K1xx\SipLicense.lic.
+              [info] Command line: "G:\BaiduNetdiskDownload\autosar tools\AUTOSAR_TOOLs\S32K144_SIP\MICROSAR\CBD1800257_D01_S32K1xx\Generators\LegacyDb2SystemDescrConverter\LegacyDb2SystemDescrConverter.exe" "G:\BaiduNetdiskDownload\autosar tools\AUTOSAR_TOOLs\S32K144_SIP\MICROSAR\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Inputfiles\CAN.dbc" -o "C:\Users\wb\AppData\Local\Temp\DaVinci\Cfg-3474142\LegacyConverterResults\1758193693622-0\ConvertedLegacy" -r 42 -e -v 19.
+              [info] Converting DBC file G:\BaiduNetdiskDownload\autosar tools\AUTOSAR_TOOLs\S32K144_SIP\MICROSAR\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Inputfiles\CAN.dbc.
+              [error] DBC attribute definition GenMsgSendType has unknown default value cyclicX.
+              [error] DBC attribute definition GenSigSendType has unknown default value cyclicX.
+              [info] Writing System Description...
+              [info] Writing 3 ECU Extracts...
+              
+              C:\Users\wb\AppData\Local\Temp\DaVinci\Cfg-3474142\LegacyConverterResults\1758193693622-0\ConvertedLegacy.arxml.
+              C:\Users\wb\AppData\Local\Temp\DaVinci\Cfg-3474142\LegacyConverterResults\1758193693622-0\ConvertedLegacy_MyECU.arxml.
+              C:\Users\wb\AppData\Local\Temp\DaVinci\Cfg-3474142\LegacyConverterResults\1758193693622-0\ConvertedLegacy_RearECU.arxml.
+              C:\Users\wb\AppData\Local\Temp\DaVinci\Cfg-3474142\LegacyConverterResults\1758193693622-0\ConvertedLegacy_Tester.arxml.
+              Elapsed time: 0.834 seconds.
+              2 Errors.
+              0 Warnings.
+              [Warning] Legacy Converter finished with errors/warnings.
+ 19:08:14 - Action 'Converting legacy file(s) to AUTOSAR files' successfully finished with warnings.
+                 [Warning] Legacy Converter finished with errors/warnings.
+ 19:08:14 - Action 'Converting legacy file(s) to AUTOSAR files' successfully finished with warnings.
+                 [Warning] Legacy Converter finished with errors/warnings.
+ 19:08:14 - Action 'Converting legacy diagnostics file(s) to AUTOSAR files' started.
+              [19:08:16] INFO   ----> Process of diagnostic specification.
+              [19:08:17] INFO   DDM-Version: 14.0.0 (RELEASE).
+              [19:08:17] INFO   Importing ODX file G:\BaiduNetdiskDownload\autosar tools\AUTOSAR_TOOLs\S32K144_SIP\MICROSAR\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Inputfiles\ForTraining.cdd, ECU: New_ECU_1, variant: CommonDiagnostics.
+              [19:08:17] INFO   Selecting ECU 'New_ECU_1'  Variant 'CommonDiagnostics'  Protocol UDS.
+              [19:08:17] INFO   Selecting Manufacturer 'Vector'.
+              [19:08:17] INFO   'Vector' was selected and 'Vector' was detected.
+              [19:08:17] INFO   Importing Database information.
+              [19:08:17] INFO   ----> Importing Variants.
+              [19:08:17] INFO   <---- Importing Variants.
+              [19:08:17] INFO   ----> Importing StateGroups.
+              [19:08:17] INFO   Importing StateMachine information.
+              [19:08:17] INFO   <---- Importing StateGroups.
+              [19:08:17] INFO   ----> Importing Services.
+              [19:08:17] INFO   Importing Service '1001'.
+              [19:08:17] INFO   Importing Service '1002'.
+              [19:08:17] INFO   Importing Service '1003'.
+              [19:08:17] INFO   Importing Service '1101'.
+              [19:08:17] INFO   Importing Service '14'.
+              [19:08:17] INFO   Importing Service '1901'.
+              [19:08:17] INFO   Importing Service '1902'.
+              [19:08:17] INFO   Importing Service '1906'.
+              [19:08:17] INFO   Importing Service '221000'.
+              [19:08:17] INFO   Importing Service '2701'.
+              [19:08:17] INFO   Importing Service '2702'.
+              [19:08:17] INFO   Importing Service '2E1000'.
+              [19:08:17] INFO   Importing Service '3E00'.
+              [19:08:17] INFO   Importing Service '8501'.
+              [19:08:17] INFO   Importing Service '8502'.
+              [19:08:17] INFO   <---- Importing Services.
+              [19:08:17] INFO   ----> Importing FaultMemory.
+              [19:08:17] INFO   Importing FaultMemory.
+              [19:08:17] WARN   Could not extract DTC format.
+              [19:08:17] INFO   AddSnapshotRecords for DTC 2.
+              [19:08:17] WARN   Could not find SnapshotRecords for DTC (0x2). .
+              [19:08:17] INFO   <---- Importing FaultMemory.
+              [19:08:17] INFO   ----> Importing FreezeFrame.
+              [19:08:17] INFO   <---- Importing FreezeFrame.
+              [19:08:17] INFO   ----> Importing DiagSettings.
+              [19:08:17] INFO   Importing DiagSettings.
+              [19:08:17] WARN   TimeBr > 100: Setting to 100.
+              [19:08:17] WARN   TimeCs > 100: Setting to 100.
+              [19:08:17] INFO   <---- Importing DiagSettings.
+              [19:08:17] INFO   ----> Importing DataCompProps.
+              [19:08:17] INFO   <---- Importing DataCompProps.
+              [19:08:17] INFO   ODX Import finished successfully.
+              [19:08:17] INFO   Shaping imported model.
+              [19:08:17] INFO   Adding shaper script to remove freeze frame 0x00.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> SHAPING preparation >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< SHAPING ready after 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> SHAPING started >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep ServiceSelection >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep ServiceSelection( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep DataPreparation >>>>>>>>>>>>>>>>.
+              [19:08:17] NOTE     - Shape Data Comp Collections.
+              [19:08:17] INFO   At Ecu .
+              [19:08:17] INFO     - Fix Unsigned Boolean.
+              [19:08:17] INFO     - Convert XInt24/XInt64 to Byte-Array.
+              [19:08:17] INFO     - Set Compu-Scale Symbols.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep DataPreparation( completed in 0.016s (16ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep ServiceDefinition >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   Finding duplicated services... .
+              [19:08:17] INFO   Destroying duplicated services... .
+              [19:08:17] INFO   At Service 0x22 SubService 0x1000 .
+              [19:08:17] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier].
+              [19:08:17] INFO     - Service has now new definition: 0x22 0x1000 Diag_RWDI_LightOnOffCounter_Read.
+              [19:08:17] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier].
+              [19:08:17] INFO     - Service has now new definition: 0x22 0x1000 Diag_RWDI_LightOnOffCounter_Read.
+              [19:08:17] INFO   At Service 0x2e SubService 0x1000 .
+              [19:08:17] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier].
+              [19:08:17] INFO     - Service has now new definition: 0x2e 0x1000 Diag_RWDI_LightOnOffCounter_Write.
+              [19:08:17] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier].
+              [19:08:17] INFO     - Service has now new definition: 0x2e 0x1000 Diag_RWDI_LightOnOffCounter_Write.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep ServiceDefinition( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep DataDefinition >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   Service: 0x2e 0x1000 Diag_RWDI_LightOnOffCounter_Write shared data components linked to: Service: 0x22 0x1000 Diag_RWDI_LightOnOffCounter_Read !!!.
+              [19:08:17] INFO   At Service 0x19 SubService 0x1 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x1 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x1 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x2 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x2 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x3 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x3 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x22 SubService 0x1000 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x27 SubService 0x1 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] INFO   At Service 0x27 SubService 0x2 (atomic) .
+              [19:08:17] INFO     - Attribute 'FaultmemoryData' changed from 'N/A' to 'TESTFAULT'.
+              [19:08:17] NOTE     - Building Service Dids.
+              [19:08:17] NOTE     - Building Routines.
+              [19:08:17] NOTE     - Shape Routine Parameter Names.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep DataDefinition( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep DataIdentifier >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep DataIdentifier( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep Service >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   At Service 0x10 .
+              [19:08:17] INFO     - Qualifier changed from 'DefaultSession_Start' to 'DiagSessionControl'.
+              [19:08:17] INFO     - Service action qualifier set to 'SessionControl'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x1 .
+              [19:08:17] INFO     - SubService action qualifier set to 'StartSession'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x2 .
+              [19:08:17] INFO     - SubService action qualifier set to 'StartSession'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x3 .
+              [19:08:17] INFO     - SubService action qualifier set to 'StartSession'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x1 .
+              [19:08:17] INFO     - Qualifier changed from 'DefaultSession_Start' to 'Default'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x2 .
+              [19:08:17] INFO     - Qualifier changed from 'ProgrammingSession_Start' to 'Programming'.
+              [19:08:17] INFO   At Service 0x10 SubService 0x3 .
+              [19:08:17] INFO     - Qualifier changed from 'ExtendedDiagnosticSession_Start' to 'Extended'.
+              [19:08:17] INFO   At Service 0x11 .
+              [19:08:17] INFO     - Qualifier changed from 'ECU_Reset_HardReset_Process' to 'EcuReset'.
+              [19:08:17] INFO   At Service 0x11 SubService 0x1 .
+              [19:08:17] INFO     - SubService action qualifier set to 'EcuReset'.
+              [19:08:17] INFO   At Service 0x11 SubService 0x1 .
+              [19:08:17] INFO     - Qualifier changed from 'ECU_Reset_HardReset_Process' to 'Hard'.
+              [19:08:17] INFO   At Service 0x14 .
+              [19:08:17] INFO     - Qualifier changed from 'FaultMemory_Clear' to 'ClearDiagInfo'.
+              [19:08:17] INFO   At Service 0x14 SubService .
+              [19:08:17] INFO     - SubService action qualifier set to 'Clear'.
+              [19:08:17] INFO     - Qualifier changed from 'FaultMemory_Clear' to 'ClearDiagInfo'.
+              [19:08:17] INFO   At Service 0x19 .
+              [19:08:17] INFO     - Qualifier changed from 'FaultMemory_ReadAllIdentified' to 'ReadDtcInfo'.
+              [19:08:17] INFO   At Service 0x19 SubService 0x2 .
+              [19:08:17] INFO     - SubService action qualifier set to 'ReadDtc'.
+              [19:08:17] INFO   At Service 0x19 SubService 0x1 .
+              [19:08:17] INFO     - SubService action qualifier set to 'ReadDtc'.
+              [19:08:17] INFO   At Service 0x19 SubService 0x6 .
+              [19:08:17] INFO     - SubService action qualifier set to 'ReadDtc'.
+              [19:08:17] INFO   At Service 0x19 SubService 0x1 .
+              [19:08:17] INFO     - Qualifier changed from 'FaultMemory_ReadNumber' to 'RNODTCBSM'.
+              [19:08:17] INFO   At Service 0x19 SubService 0x2 .
+              [19:08:17] INFO     - Qualifier changed from 'FaultMemory_ReadAllIdentified' to 'RDTCBSM'.
+              [19:08:17] INFO   At Service 0x19 SubService 0x6 .
+              [19:08:17] INFO     - Qualifier changed from 'FaultMemory_Read_extended' to 'RDTCEDRBDN'.
+              [19:08:17] INFO   At Service 0x22 .
+              [19:08:17] INFO     - Qualifier changed from 'Diag_RWDI_LightOnOffCounter_Read' to 'ReadDataById'.
+              [19:08:17] INFO     - Service action qualifier set to 'Read'.
+              [19:08:17] INFO   At Service 0x22 SubService 0x1000 .
+              [19:08:17] INFO     - SubService action qualifier set to 'ReadDid'.
+              [19:08:17] INFO   At Service 0x27 .
+              [19:08:17] INFO     - Qualifier changed from 'Seed_Level1_Request' to 'SecurityAccess'.
+              [19:08:17] INFO     - Service action qualifier set to 'SecurityAccess'.
+              [19:08:17] INFO   At Service 0x27 SubService 0x2 .
+              [19:08:17] INFO     - SubService action qualifier set to 'SendKey'.
+              [19:08:17] INFO   At Service 0x27 SubService 0x1 .
+              [19:08:17] INFO     - SubService action qualifier set to 'GetSeed'.
+              [19:08:17] INFO   At Service 0x2e .
+              [19:08:17] INFO     - Qualifier changed from 'Diag_RWDI_LightOnOffCounter_Write' to 'WriteDataById'.
+              [19:08:17] INFO     - Service action qualifier set to 'Write'.
+              [19:08:17] INFO   At Service 0x2e SubService 0x1000 .
+              [19:08:17] INFO     - SubService action qualifier set to 'WriteDid'.
+              [19:08:17] INFO   At Service 0x3e .
+              [19:08:17] INFO     - Qualifier changed from 'TesterPresent_Send' to 'TesterPresent'.
+              [19:08:17] INFO   At Service 0x3e SubService 0x0 .
+              [19:08:17] INFO     - SubService action qualifier set to 'Send'.
+              [19:08:17] INFO     - Qualifier changed from 'TesterPresent_Send' to 'TesterPresent'.
+              [19:08:17] INFO   At Service 0x85 .
+              [19:08:17] INFO     - Qualifier changed from 'ControlDTCSetting_On' to 'ControlDtcSetting'.
+              [19:08:17] INFO   At Service 0x85 SubService 0x1 .
+              [19:08:17] INFO     - SubService action qualifier set to 'ControlDtcSetting'.
+              [19:08:17] INFO   At Service 0x85 SubService 0x2 .
+              [19:08:17] INFO     - SubService action qualifier set to 'ControlDtcSetting'.
+              [19:08:17] INFO   At Service 0x85 SubService 0x1 .
+              [19:08:17] INFO     - Qualifier changed from 'ControlDTCSetting_On' to 'Enable'.
+              [19:08:17] INFO   At Service 0x85 SubService 0x2 .
+              [19:08:17] INFO     - Qualifier changed from 'ControlDTCSetting_Off' to 'Disable'.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep Service( completed in 0.016s (16ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep StateMachine >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   At Ecu .
+              [19:08:17] INFO     - Session 'Default' does not have any P2 timings! Created default P2: 50ms.
+              [19:08:17] INFO     - Session 'Default' does not have any P2Ex timings! Created default P2Ex: 5000ms.
+              [19:08:17] INFO     - Session 'Programming' does not have any P2 timings! Created default P2: 50ms.
+              [19:08:17] INFO     - Session 'Programming' does not have any P2Ex timings! Created default P2Ex: 5000ms.
+              [19:08:17] INFO     - Session 'Extended' does not have any P2 timings! Created default P2: 50ms.
+              [19:08:17] INFO     - Session 'Extended' does not have any P2Ex timings! Created default P2Ex: 5000ms.
+              [19:08:17] NOTE     - Building Diagnostic Sessions.
+              [19:08:17] NOTE     -  + Session 'Default' created.
+              [19:08:17] NOTE     -  + Session 'Programming' created.
+              [19:08:17] NOTE     -  + Session 'Extended' created.
+              [19:08:17] NOTE     - Building Diagnostic Securities.
+              [19:08:17] NOTE     -  + Security 'Level_01' created.
+              [19:08:17] NOTE     - Building Access Conditions.
+              [19:08:17] NOTE     -  + Access Cond '|' created.
+              [19:08:17] NOTE     -  + Access Cond '02;03|' created.
+              [19:08:17] NOTE     - Building Access Conditions - finshed.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep StateMachine( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep StateMachine2 >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep StateMachine2( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep Settings >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   At Ecu 'New_ECU_1' .
+              [19:08:17] INFO     - Set 'periodic rate slow' to default '1000'.
+              [19:08:17] INFO     - Set 'periodic rate medium' to default '100'.
+              [19:08:17] INFO     - Set 'periodic rate fast' to default '20'.
+              [19:08:17] INFO     - Set 'maximum number of dynamically defined dids' to '5'.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep Settings( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep FaultMemory >>>>>>>>>>>>>>>>.
+              [19:08:17] NOTE     - Building Diagnostic Event Memories.
+              [19:08:17] INFO   At Ecu .
+              [19:08:17] INFO     -  + Event-Memory 'PrimaryMemory' created.
+              [19:08:17] INFO   At DTC 0x2 .
+              [19:08:17] INFO     - Member Attribute 'DTC_CLASSIFICATION' set to 'NULL'.
+              [19:08:17] INFO     - Member Attribute 'READINESS_GROUP' set to 'NULL'.
+              [19:08:17] INFO     - Qualifier changed from 'DTC_2' to 'DTC_0x000002'.
+              [19:08:17] INFO     - Member Attribute 'DTC_TYPE' set to default value 'Fault'.
+              [19:08:17] INFO     - Member Attribute 'PRIORITY' set to '2'.
+              [19:08:17] INFO     - Member Attribute 'OPERATION_CYCLE' set to 'DEM_IGNITION'.
+              [19:08:17] INFO     - Member Attribute 'AGING_CYCLE' set to 'DEM_IGNITION'.
+              [19:08:17] INFO     - Member Attribute 'AGING_COUNTER' set to '1'.
+              [19:08:17] INFO     - Member Attribute 'HEALING_CYCLE' set to default value 'NULL'.
+              [19:08:17] INFO     - Member Attribute 'HEALING_COUNTER' set to default value 'NULL'.
+              [19:08:17] INFO     - Add to 'EventMemory' value(s) 'Primary'.
+              [19:08:17] INFO     - Member Attribute 'AGING_ALLOWED' set to 'FALSE'.
+              [19:08:17] INFO     - Member Attribute 'DEBOUNCE_SETTING' changed from 'NONE' to 'COUNTER_BASED'.
+              [19:08:17] INFO   At DTC 0x2 Debounce type: 'COUNTER_BASED' .
+              [19:08:17] INFO     - Counter Debounce Setting 'JUMP_PASSED' set to 'FALSE'.
+              [19:08:17] INFO     - Counter Debounce Setting 'JUMP_FAILED' set to 'FALSE'.
+              [19:08:17] INFO     - Attribute 'THRESHOLD_STORAGE' setting to default value 'NULL'.
+              [19:08:17] INFO     - Attribute 'THRESHOLD_PASSED' setting to default value 'NULL'.
+              [19:08:17] INFO     - Attribute 'THRESHOLD_FAILED' setting to default value 'NULL'.
+              [19:08:17] INFO     - Counter Debounce Setting 'STEP_SIZE_FAILED' set to '1'.
+              [19:08:17] INFO     - Counter Debounce Setting 'STEP_SIZE_PASSED' set to '1'.
+              [19:08:17] INFO   At DTC 0x2 DEBOUNCE_SETTING: COUNTER_BASED .
+              [19:08:17] INFO     - Counter Debounce Setting 'JUMP_FAILED' changed from 'FALSE' to 'TRUE'.
+              [19:08:17] INFO   At Ecu 'New_ECU_1' .
+              [19:08:17] INFO     - Set property 'ssrNumeration' to 'calculated'.
+              [19:08:17] INFO     - Set property 'ssrUpdatable' to 'true'.
+              [19:08:17] INFO     - Set property 'ecgNaming' to 'singleElem'.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep FaultMemory( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep FaultMemory2 >>>>>>>>>>>>>>>>.
+              [19:08:17] NOTE     - Building DidSets. WWH-OBD supported: false.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep FaultMemory2( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep Obd >>>>>>>>>>>>>>>>.
+              [19:08:17] NOTE     - Deleting OBD Sub-Services for Pids.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep Obd( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   >>>>>>>>>>>>>>>> ShapingStep CleanUp >>>>>>>>>>>>>>>>.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< ShapingStep CleanUp( completed in 0s (0ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   <<<<<<<<<<<<<<<< SHAPING finished after 0.032s (32ms) <<<<<<<<<<<<<<<<.
+              [19:08:17] INFO   Shaping AR-Export.
+              [19:08:17] INFO   ----> Shaping DescDataModel.
+              [19:08:17] INFO   ----> Shape DID data.
+              [19:08:17] INFO   <---- Finished shaping DID data.
+              [19:08:17] INFO   ----> Shape service data.
+              [19:08:17] INFO   <---- Finished shaping service data.
+              [19:08:17] INFO   <---- Finished shaping DescDataModel .
+              [19:08:17] INFO   Exporting ECUC module configurations to file: C:\Users\wb\AppData\Local\Temp\DaVinci\Cfg-3474142\DiagnosticsImportService\1758193696791-0\DiagnosticsDescriptionData2949148977411898327.xml.
+              [19:08:17] INFO   ----> Create ECUC from imported diagnostic data.
+              [19:08:17] NOTE   Using EcucEx-Parameter 'DemDidQualifierMode' = 'R19' (default).
+              [19:08:17] NOTE   Using EcucEx-Parameter 'DcmQualifierMode' = 'R19' (default).
+              [19:08:17] INFO   ----> STEP 1: Create ECUC model.
+              [19:08:17] INFO   Creating Dcm module configuration...
+              [19:08:17] INFO   Creating Dem module configuration...
+              [19:08:17] INFO   <---- STEP 1: Finished.
+              [19:08:17] INFO   ----> STEP 2: Postprocess created ECUC model.
+              [19:08:17] INFO   ----> Decorate imported object qualifiers/shortnames.
+              [19:08:17] INFO   <---- Finished decorating qualifiers/shortnames.
+              [19:08:17] INFO   ----> Transform imported object qualifiers/shortnames to match AUTOSAR IDENTIFIER pattern restriction (except length limit).
+              [19:08:17] INFO   <---- Finished transforming shortnames.
+              [19:08:17] INFO   ----> Ensure uniqueness of container shortnames within their scope.
+              [19:08:17] INFO   <---- Finished ensuring uniqueness of container shortnames.
+              [19:08:17] INFO   ----> Truncate shortnames whose length exceeds the 128 character limit for AUTOSAR shortnames.
+              [19:08:17] INFO   <---- Finished truncating shortnames.
+              [19:08:17] INFO   ----> Resolve reference parameters.
+              [19:08:17] INFO   <---- Finished resolving reference parameters.
+              [19:08:17] INFO   <---- STEP 2: Finished.
+              [19:08:17] INFO   ----> STEP 3: Serialize ECUC model to XML.
+              [19:08:17] INFO   <---- STEP 3: Finished.
+              [19:08:17] INFO   <---- Finished creation of ECUC from imported diagnostic data.
+              [19:08:17] INFO   <---- Process of diagnostic specification.
+ 19:08:17 - Action 'Converting legacy diagnostics file(s) to AUTOSAR files' successfully finished.
+ 19:08:17 - Action 'Input File Pre-Processing' finished.
+ 19:08:17 - Action 'Create copy of the Project' started.
+              Copy project 'G:\BaiduNetdiskDownload\autosar tools\AUTOSAR_TOOLs\S32K144_SIP\MICROSAR\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR' to 'C:\Users\wb\AppData\Local\Temp\DaVinci\Cfg-3474142\Workflow\1758193697938-0'...
+              Adjusting DPA file of copied project...
+ 19:08:18 - Action 'Create copy of the Project' successfully finished.
+ 19:08:18 - Action 'Close Project' started.
+ 19:08:18 - Action 'Close Project' successfully finished.
+ 19:08:22 - Action 'Prepare System Extract' started.
+ 19:08:22 - Action 'Preprocessing System Extract' started.
+ 19:08:22 - Action 'Preprocessing System Extract' successfully finished.
+ 19:08:22 - Action 'Create OEM Communication Extract' started.
+ 19:08:22 - Action 'Create OEM Communication Extract' successfully finished.
+ 19:08:22 - Action 'Prepare System Extract' successfully finished.
+ 19:08:22 - Action 'Updating the project' started.
+ 19:08:26 - Action 'Create ECU configuration' started.
+              [Warning] COM52013: No transmission mode declared for the ISignalIPdu.
+                          Extract Path: /PDU/msg_Tranmit2_oCAN00
+                          Ecuc    Path: /Com/ComConfig/msg_Tranmit2_oCAN00_4035c8a5_Tx/ComTxIPdu.
+ 19:08:31 - Action 'Create ECU configuration' successfully finished with warnings.
+                 [Warning] COM52013: No transmission mode declared for the ISignalIPdu.
+                     Extract Path: /PDU/msg_Tranmit2_oCAN00
+                     Ecuc    Path: /Com/ComConfig/msg_Tranmit2_oCAN00_4035c8a5_Tx/ComTxIPdu.
+ 19:08:31 - Action 'Update ECU configuration' started.
+ 19:08:31 - Action 'Update ECU configuration' started.
+ 19:08:37 - Action 'Update ECU configuration' successfully finished.
+ 19:08:37 - Action 'Update ECU configuration' successfully finished.
+ 19:08:37 - Action 'Updating the project' finished.
+ 19:08:37 - Action 'Adapt project file' started.
+ 19:08:37 - Action 'Adapt project file' successfully finished.
+ 19:08:37 - Action 'Generate update report' started.
+ 19:08:46 - Action 'Generate update report' successfully finished.
+ 19:08:46 - Action 'Execute Solving Actions' started.
+              Executing Auto-Solving-Actions...
+              Auto-Solving-Actions done.
+              Executing update specific Preferred-Solving-Actions...
+              Update specific Preferred-Solving-Actions done.
+ 19:08:49 - Action 'Execute Solving Actions' successfully finished.
+ 19:08:49 - Action 'Update RTE configuration' started.
+ 19:08:50 - Action 'Update RTE configuration' successfully finished.
+ 19:08:50 - Action 'Align differences after successful update' started.
+ 19:08:50 - Action 'Align differences after successful update' successfully finished.
+ 19:08:50 - Action 'Clean up update data' started.
+ 19:08:50 - Action 'Clean up update data' successfully finished.
+19:08:55 - Workflow 'Update workflow.' finished.

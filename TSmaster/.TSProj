@@ -1,0 +1,9 @@
+﻿[Project]
+LoadCount=3
+GUID=1C726128-5101-40BF-9BE9-6FD4A7081492
+TSAppVersion=100
+
+[TSMaster]
+TSMasterVersion=2024.8.12.1163
+TSMasterArchitect=x64
+
